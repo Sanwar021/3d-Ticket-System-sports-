@@ -1,0 +1,146 @@
+[
+  {
+    "id": "evt-fb-01",
+    "sport": "football",
+    "stadiumId": "northlight-park",
+    "competition": "Continental Premier League",
+    "round": "Matchweek 22",
+    "date": "Sat 16 Jan 2027",
+    "time": "20:00",
+    "gatesOpen": "18:00",
+    "homeTeam": {
+      "name": "Kestrel City",
+      "shortName": "Kestrel",
+      "code": "KSC",
+      "primaryColor": "#0ea5a4",
+      "accentColor": "#f8fafc"
+    },
+    "awayTeam": {
+      "name": "Harbor United",
+      "shortName": "Harbor",
+      "code": "HBU",
+      "primaryColor": "#f43f5e",
+      "accentColor": "#fda4af"
+    },
+    "tagline": "Under the Northlight — title race showdown",
+    "ribbonMessages": [
+      "WELCOME TO NORTHLIGHT PARK",
+      "MATCH DAY — CONTINENTAL PREMIER LEAGUE",
+      "KESTREL CITY  vs  HARBOR UNITED",
+      "SAT 16 JAN 2027  •  KICKOFF 20:00",
+      "SELECT YOUR SEAT IN INTERACTIVE 3D",
+      "CLUB LOUNGE & VIP HOSPITALITY AVAILABLE"
+    ],
+    "availabilitySeed": 101,
+    "soldRatio": 0.34,
+    "priceMultiplier": 1.0
+  },
+  {
+    "id": "evt-fb-02",
+    "sport": "football",
+    "stadiumId": "northlight-park",
+    "competition": "Northlight Cup",
+    "round": "Grand Final",
+    "date": "Wed 27 Jan 2027",
+    "time": "19:45",
+    "gatesOpen": "17:45",
+    "homeTeam": {
+      "name": "Albion Rovers",
+      "shortName": "Albion",
+      "code": "ALB",
+      "primaryColor": "#3b82f6",
+      "accentColor": "#93c5fd"
+    },
+    "awayTeam": {
+      "name": "Meridian FC",
+      "shortName": "Meridian",
+      "code": "MRD",
+      "primaryColor": "#f59e0b",
+      "accentColor": "#fde68a"
+    },
+    "tagline": "Silverware on the line under the floodlights",
+    "ribbonMessages": [
+      "WELCOME TO NORTHLIGHT PARK",
+      "NORTHLIGHT CUP FINAL  •  OFFICIAL TICKETING",
+      "ALBION ROVERS  vs  MERIDIAN FC",
+      "WED 27 JAN 2027  •  KICKOFF 19:45",
+      "LIMITED FINAL SEATS REMAINING",
+      "EXPERIENCE THE VIEW FROM YOUR SEAT"
+    ],
+    "availabilitySeed": 207,
+    "soldRatio": 0.56,
+    "priceMultiplier": 1.25
+  },
+  {
+    "id": "evt-cr-01",
+    "sport": "cricket",
+    "stadiumId": "lords-cricket-ground",
+    "competition": "Global T20 Championship",
+    "round": "Super Eight — Lord’s Night Fixture",
+    "date": "Sun 24 Jan 2027",
+    "time": "19:00",
+    "gatesOpen": "17:00",
+    "homeTeam": {
+      "name": "Northern Stags",
+      "shortName": "Stags",
+      "code": "NST",
+      "primaryColor": "#006a4e",
+      "accentColor": "#f42a41"
+    },
+    "awayTeam": {
+      "name": "Coastal Strikers",
+      "shortName": "Strikers",
+      "code": "CST",
+      "primaryColor": "#0284c7",
+      "accentColor": "#7dd3fc"
+    },
+    "tagline": "Evening cricket under the lights at Lord’s",
+    "ribbonMessages": [
+      "LORD’S CRICKET GROUND",
+      "ST JOHN’S WOOD  •  LONDON",
+      "NORTHERN STAGS  vs  COASTAL STRIKERS",
+      "SUN 24 JAN 2027  •  FIRST BALL 19:00",
+      "GRAND STAND  •  EASTERN GALLERY  •  CLUB HOUSE",
+      "SHAHEED ABU SAYED STAND & NORTH STAND"
+    ],
+    "availabilitySeed": 313,
+    "soldRatio": 0.31,
+    "priceMultiplier": 0.95
+  },
+  {
+    "id": "evt-cr-02",
+    "sport": "cricket",
+    "stadiumId": "lords-cricket-ground",
+    "competition": "International ODI Series",
+    "round": "3rd One-Day Match",
+    "date": "Fri 05 Feb 2027",
+    "time": "14:30",
+    "gatesOpen": "12:30",
+    "homeTeam": {
+      "name": "Royal Falcons",
+      "shortName": "Falcons",
+      "code": "RFL",
+      "primaryColor": "#006a4e",
+      "accentColor": "#f59e0b"
+    },
+    "awayTeam": {
+      "name": "Crown Mariners",
+      "shortName": "Mariners",
+      "code": "CRM",
+      "primaryColor": "#e11d48",
+      "accentColor": "#fda4af"
+    },
+    "tagline": "Day-night 50-over decider at Lord’s",
+    "ribbonMessages": [
+      "LORD’S CRICKET GROUND",
+      "INTERNATIONAL ODI SERIES  •  LONDON",
+      "ROYAL FALCONS  vs  CROWN MARINERS",
+      "FRI 05 FEB 2027  •  FIRST BALL 14:30",
+      "DAY-NIGHT CRICKET AT LORD’S",
+      "PRESIDENTIAL & CORPORATE BOXES AVAILABLE"
+    ],
+    "availabilitySeed": 419,
+    "soldRatio": 0.42,
+    "priceMultiplier": 1.1
+  }
+]

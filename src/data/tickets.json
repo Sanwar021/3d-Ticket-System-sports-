@@ -1,0 +1,120 @@
+{
+  "currency": "USD",
+  "currencySymbol": "$",
+  "serviceFeeRate": 0.08,
+  "facilityFeePerTicket": 4.5,
+  "categories": [
+    {
+      "category": "VIP Club Hospitality",
+      "label": "VIP Club Hospitality",
+      "footballPrice": 320,
+      "cricketPrice": 285,
+      "perks": [
+        "Priority pink-plaza VIP gate",
+        "Glass-fronted lounge access",
+        "Curated pre-match dining & drinks",
+        "Padded heated leather seating"
+      ],
+      "accentColor": "#f59e0b"
+    },
+    {
+      "category": "Centerline Premium",
+      "label": "Centerline Premium",
+      "footballPrice": 170,
+      "cricketPrice": 148,
+      "perks": [
+        "Unobstructed centerline sightline",
+        "Fast-track concourse entry",
+        "Extra legroom lower bowl"
+      ],
+      "accentColor": "#34d399"
+    },
+    {
+      "category": "Sideline / Wing",
+      "label": "Sideline / Wing",
+      "footballPrice": 108,
+      "cricketPrice": 95,
+      "perks": [
+        "Close lower-tier atmosphere",
+        "Covered roof overhang",
+        "Concourse food & drink access"
+      ],
+      "accentColor": "#2dd4bf"
+    },
+    {
+      "category": "Corner Lower",
+      "label": "Corner Lower",
+      "footballPrice": 85,
+      "cricketPrice": 78,
+      "perks": [
+        "Dynamic corner angle",
+        "Great value lower bowl seating"
+      ],
+      "accentColor": "#38bdf8"
+    },
+    {
+      "category": "Behind Goal / End",
+      "label": "Behind Goal / End",
+      "footballPrice": 78,
+      "cricketPrice": 84,
+      "perks": [
+        "End-on tactical perspective",
+        "Supporter stand energy"
+      ],
+      "accentColor": "#818cf8"
+    },
+    {
+      "category": "Standard Upper",
+      "label": "Standard Upper",
+      "footballPrice": 68,
+      "cricketPrice": 60,
+      "perks": [
+        "Elevated full-stadium panorama",
+        "Clear floodlit sightlines"
+      ],
+      "accentColor": "#94a3b8"
+    }
+  ],
+  "spotlightTickets": [
+    {
+      "ticketId": "tkt-fb01-108-r4-s19",
+      "eventId": "evt-fb-01",
+      "sectionId": "sec-108",
+      "row": 4,
+      "seatNumber": 19,
+      "category": "Centerline Premium",
+      "price": 182,
+      "availability": "available"
+    },
+    {
+      "ticketId": "tkt-fb01-c03-r1-s14",
+      "eventId": "evt-fb-01",
+      "sectionId": "sec-c03",
+      "row": 1,
+      "seatNumber": 14,
+      "category": "VIP Club Hospitality",
+      "price": 345,
+      "availability": "available"
+    },
+    {
+      "ticketId": "tkt-cr01-102-r6-s20",
+      "eventId": "evt-cr-01",
+      "sectionId": "sec-102",
+      "row": 6,
+      "seatNumber": 20,
+      "category": "Centerline Premium",
+      "price": 142,
+      "availability": "available"
+    },
+    {
+      "ticketId": "tkt-cr01-c01-r2-s12",
+      "eventId": "evt-cr-01",
+      "sectionId": "sec-c01",
+      "row": 2,
+      "seatNumber": 12,
+      "category": "VIP Club Hospitality",
+      "price": 260,
+      "availability": "available"
+    }
+  ]
+}

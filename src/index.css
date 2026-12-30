@@ -1,0 +1,380 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --font-serif: 'Instrument Serif', serif;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #05080d;
+    font-family: var(--font-sans);
+    color: #f8fafc;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.font-serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+.luxury-ticket {
+  background: linear-gradient(165deg, #0d1a24 0%, #070d15 65%, #120d1a 100%);
+}
+
+:focus-visible {
+  outline: 2px solid #f1d7a7;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  html, body, #root { overflow: visible !important; background: #fff !important; color: #000 !important; }
+}
+
+.glass-panel {
+  background: #191b19;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-pill {
+  background: rgba(8, 13, 22, 0.68);
+  backdrop-filter: blur(18px) saturate(135%);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    0 12px 32px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-button {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  transition: all 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.glass-button:hover {
+  background: rgba(255, 255, 255, 0.11);
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.amber-cta {
+  background: #cfb58a;
+  color: #090b10;
+  box-shadow:
+    0 5px 16px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  transition: all 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.amber-cta:hover {
+  background: #e2c99e;
+  box-shadow:
+    0 8px 18px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  transform: translateY(-1px);
+}
+
+.guide-trigger {
+  position: fixed;
+  left: 1rem;
+  bottom: calc(4rem + env(safe-area-inset-bottom));
+  z-index: 29;
+  min-height: 44px;
+  padding-inline: 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.75rem;
+}
+
+.guide-dialog {
+  margin: auto;
+  max-width: min(28rem, calc(100vw - 2rem));
+  padding: 1.25rem;
+  color: #f7f4ed;
+  border-radius: 1rem;
+}
+
+.guide-dialog::backdrop { background: rgb(4 5 5 / 72%); }
+
+.sport-eyebrow {
+  font: 600 0.68rem var(--font-mono);
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.sport-loading-title,
+.match-pass-header h2 {
+  margin-block: 0.5rem;
+  font: 700 clamp(2.4rem, 8vw, 5rem) / 0.95 var(--font-display);
+  letter-spacing: -0.075em;
+  text-transform: uppercase;
+}
+
+.sport-loading-track { height: 3px; overflow: hidden; background: #444; }
+.sport-loading-track span {
+  display: block;
+  width: 35%;
+  height: 100%;
+  background: #f5f5ef;
+  animation: sport-sweep 1.4s ease-in-out infinite alternate;
+}
+@keyframes sport-sweep { to { transform: translateX(185%); } }
+
+.match-confirmation {
+  margin: auto;
+  width: min(42rem, calc(100% - 1.25rem));
+  max-height: 94dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #f5f5ef;
+  color: #121212;
+  border: 1px solid #505050;
+}
+.match-confirmation[open] { animation: fadeSlideUp 240ms ease-out; }
+.match-confirmation::backdrop { background: rgb(0 0 0 / 80%); }
+.match-pass-header {
+  position: relative;
+  padding: clamp(1rem, 4vw, 2rem);
+  padding-top: 1.5rem;
+  background: #111;
+  color: #fff;
+  border-bottom: 4px solid #a7c1a5;
+}
+.match-pass-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  font: 500 0.75rem var(--font-mono);
+}
+.sport-close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+}
+.match-pass-body { padding: clamp(0.85rem, 3vw, 1.5rem); }
+.match-pass { padding: 1rem; border: 1px solid #b6b7ae; margin-bottom: 0.85rem; }
+.match-pass h3 {
+  font: 700 clamp(1.25rem, 4vw, 2.15rem) / 1.05 var(--font-display);
+  letter-spacing: -0.04em;
+  margin: 0.4rem 0 0.6rem;
+}
+.match-pass p { font-size: 0.8rem; }
+.match-pass-seats { margin-top: 0.85rem; border-top: 1px dashed #75776d; }
+.match-pass-seats li, .match-pass-total div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding-block: 0.5rem;
+  font-size: 0.8rem;
+}
+.match-pass-seats li + li { border-top: 1px solid #ccc; }
+.match-pass-seats small { display: block; color: #474840; text-transform: capitalize; }
+.match-pass-total div:last-child { border-top: 1px solid; font-weight: 700; font-size: 1.05rem; }
+.match-pass-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0 1rem 1rem; }
+.sport-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex: 1 1 12rem;
+  min-height: 44px;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid currentColor;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sport-action:hover { background: #deded6; color: #111; }
+.sport-action-dark { background: #141414; color: #fff; }
+.sport-checkout { background: #141414; }
+.sport-checkout .amber-cta { background: #f5f5ef; color: #141414; border-radius: 0; box-shadow: none; }
+.sport-checkout .amber-cta:hover { background: #dcded5; }
+
+@media print {
+  main > :not(.match-confirmation) { display: none !important; }
+  main { height: auto !important; overflow: visible !important; background: white !important; }
+  .match-confirmation[open] {
+    position: static;
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+    border: 0;
+  }
+  .match-confirmation::backdrop { display: none; }
+  .match-pass-header { background: white; color: black; }
+  .match-pass { break-inside: avoid; }
+}
+
+.booking-input {
+  min-width: 0;
+  min-height: 44px;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #62635a;
+  border-radius: 0.5rem;
+  background: #20221f;
+  color: #f7f4ed;
+  color-scheme: dark;
+}
+
+@media (max-width: 639px) {
+  .stadium-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0.75rem;
+    padding-top: max(0.5rem, env(safe-area-inset-top));
+  }
+  .stadium-header > button span:first-child { white-space: normal; overflow-wrap: anywhere; }
+  .stadium-header > div { display: contents; }
+  .stadium-header > div > button { min-width: 0; }
+  .stadium-header > div > button > div:last-child { white-space: normal; }
+  .stadium-header > div > div {
+    grid-column: 1 / -1;
+    justify-self: end;
+    pointer-events: auto;
+    margin-top: -0.75rem;
+  }
+  .stadium-footer { padding-bottom: max(0.75rem, env(safe-area-inset-bottom)); }
+  .stadium-footer > div:first-child { min-width: 0; gap: 0.25rem; }
+  .stadium-footer > div:first-child > div { flex-wrap: wrap; gap: 0 0.5rem; }
+  .stadium-footer > div:last-child { flex-shrink: 0; }
+  .stadium-footer[data-view="seat"] { bottom: calc(3rem + env(safe-area-inset-bottom)); }
+  .stadium-seat-actions {
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    inset-inline: 1rem;
+    justify-content: center;
+  }
+  .section-picker { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
+  .section-picker > div {
+    max-height: calc(100dvh - 10rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .guide-trigger { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
+  main:has(.stadium-footer[data-view="seat"]) .guide-trigger {
+    left: auto;
+    right: 1rem;
+    bottom: calc(4.5rem + env(safe-area-inset-bottom));
+  }
+  main:has(.stadium-footer[data-view="section"]) .guide-trigger {
+    bottom: calc(9.25rem + env(safe-area-inset-bottom));
+  }
+  .section-picker button, .stadium-header button, .stadium-footer button,
+  .stadium-seat-actions button, .match-picker button, .basket-sheet button,
+  .guide-dialog button { min-height: 44px; }
+  .stadium-seat-actions button { min-width: 44px; }
+  .basket-sheet { min-height: 0; padding-bottom: env(safe-area-inset-bottom); }
+  .basket-sheet > :first-child,
+  .basket-sheet > :last-child { flex-shrink: 0; }
+  .basket-sheet > .custom-scroll { min-height: 0; overscroll-behavior: contain; }
+  .basket-sheet input, .booking-input { font-size: 16px; }
+  .match-picker > .custom-scroll { min-height: 0; overscroll-behavior: contain; }
+}
+
+@media (max-height: 520px) {
+  .basket-sheet { height: min(100dvh, 100%); overflow-y: auto; }
+  .basket-sheet > .custom-scroll { flex: 1 0 auto; }
+  .guide-dialog { max-height: calc(100dvh - 1rem); overflow-y: auto; }
+  .match-picker { overflow-y: auto; }
+  .match-picker > .custom-scroll { flex-shrink: 0; }
+}
+
+.amber-cta:active {
+  transform: translateY(0);
+}
+
+/* Custom thin scrollbars inside drawers/modals */
+.custom-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.16);
+  border-radius: 9999px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes subtlePulse {
+  0%, 100% {
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.28s ease-out forwards;
+}
+
+.animate-subtle-pulse {
+  animation: subtlePulse 2.4s ease-in-out infinite;
+}
